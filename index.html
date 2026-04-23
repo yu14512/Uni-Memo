@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uni Memo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h2>Uni Memo</h2>
+
+<!-- 課題入力 -->
+<h3>課題追加</h3>
+
+<label>課題内容</label>
+<input id="task" placeholder="例：レポート提出">
+
+<label>科目名</label>
+<input id="subject" list="subjects" placeholder="例：数学">
+<datalist id="subjects"></datalist>
+
+<select id="fromSchedule">
+<option value="">時間割から選択</option>
+</select>
+
+<label>締切</label>
+<input type="date" id="date">
+
+<label>優先度</label>
+<select id="priority">
+<option value="1">低</option>
+<option value="2">中</option>
+<option value="3">高</option>
+</select>
+
+<button type="button" onclick="add()">追加</button>
+
+<ul id="list"></ul>
+
+<hr>
+
+<!-- 時間割登録 -->
+<h3>時間割登録</h3>
+
+<label>曜日</label>
+<select id="day">
+<option value="月">月</option>
+<option value="火">火</option>
+<option value="水">水</option>
+<option value="木">木</option>
+<option value="金">金</option>
+<option value="土">土</option>
+</select>
+
+<label>科目名</label>
+<input id="subject2" placeholder="例：英語">
+
+<label>ひとことメモ</label>
+<input id="memo" placeholder="例：毎週小テスト">
+
+<button id="scheduleBtn">登録</button>
+
+<h4>登録した時間割</h4>
+<div id="scheduleList"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
